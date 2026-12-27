@@ -1,0 +1,301 @@
+<!-- product.html -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>APX Parts | تفاصيل القطعة</title>
+<meta name="description" content="قطع غيار رينج روفر ولاند روفر وجاكوار. اطلب على واتساب وأكد برقم الشاسيه. Range Rover, Land Rover and Jaguar part details.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="APX Parts | Part details">
+<meta property="og:description" content="قطع غيار رينج روفر ولاند روفر وجاكوار. جملة وقطاعي في كل مصر.">
+<meta property="og:image" content="https://apxparts.github.io/4-radiator-a.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M3 21L29 10' stroke='%23c8102e' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-style='italic' font-size='14' text-anchor='middle' fill='%23dde0e3'%3EAPX%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="index.html" aria-label="APX Parts">
+      <svg viewBox="0 0 128 40" role="img" aria-hidden="true">
+        <text x="2" y="28" font-family="Arial,sans-serif" font-size="30" font-weight="900" font-style="italic" fill="#dde0e3">APX</text>
+        <path d="M0 25Q40 12 82 14Q42 17 0 25Z" fill="#c8102e"/>
+        <text x="76" y="28" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#b9bec4">PARTS</text>
+      </svg>
+    </a>
+    <div class="header-tools">
+      <button class="lang" type="button" id="lang">English</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة / Menu"><span></span></button>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="catalog.html" data-en="Catalog">الكتالوج</a>
+      <a href="index.html#vehicles" data-en="Your car">سيارتك</a>
+      <a href="index.html#service" data-en="Home maintenance">صيانة أمام منزلك</a>
+      <a href="index.html#contact" data-en="Contact">تواصل معنا</a>
+      <a class="btn btn--red btn--small" href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <nav class="crumbs" aria-label="مسار التصفح / Breadcrumb">
+    <a href="catalog.html" data-en="Catalog">الكتالوج</a>
+    <span aria-hidden="true">/</span>
+    <a id="crumb-cat" href="catalog.html" data-en="All parts">كل القطع</a>
+  </nav>
+
+  <noscript>
+    <div class="state">
+      <p>لعرض تفاصيل القطعة فعّل JavaScript أو تصفح الكتالوج.</p>
+      <a class="btn btn--red" href="catalog.html">تصفح الكتالوج</a>
+    </div>
+  </noscript>
+
+  <div class="loading js-only" id="loading" role="status"><span class="sr-only" data-en="Loading the part">جارٍ تحميل القطعة</span></div>
+
+  <div class="state" id="missing" hidden>
+    <h1 data-en="Part not found">القطعة غير موجودة</h1>
+    <a class="btn btn--red" href="catalog.html" data-en="Browse the catalog">تصفح الكتالوج</a>
+  </div>
+
+  <div class="state" id="failed" hidden>
+    <h1 data-en="The part could not be loaded">تعذّر تحميل القطعة</h1>
+    <p data-en="Check your connection and reload the page.">تأكد من الاتصال وأعد تحميل الصفحة.</p>
+    <a class="btn btn--red" href="catalog.html" data-en="Browse the catalog">تصفح الكتالوج</a>
+  </div>
+
+  <article class="product" id="product" hidden>
+    <div class="gallery">
+      <div class="gallery-main" id="photo"><img id="main-img" alt=""></div>
+      <div class="card-thumbs" id="thumbs"></div>
+    </div>
+    <div class="product-info" id="info">
+      <h1><span class="n" id="name"></span><span class="card-en" lang="en" id="name-en"></span></h1>
+    </div>
+  </article>
+</div>
+
+<section class="section section--mist" id="more" hidden>
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-en="More in this category">قطع أخرى في نفس القسم</h2>
+      <a class="text-link" id="more-link" href="catalog.html" data-en="View the category">عرض القسم</a>
+    </div>
+    <ul class="parts" id="related"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2 lang="en">APX Parts</h2>
+        <p data-en="Range Rover, Land Rover and Jaguar parts. Wholesale and retail across Egypt.">أبكس بارتس: قطع غيار رينج روفر ولاند روفر وجاكوار. جملة وقطاعي في كل مصر.</p>
+        <p><a href="https://apxparts.github.io/" class="ltr">apxparts.github.io</a></p>
+      </div>
+      <div>
+        <h2 data-en="Contact">تواصل</h2>
+        <ul>
+          <li><a href="tel:+201070606022" class="ltr">01070606022</a></li>
+          <li><a href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a></li>
+          <li><a href="catalog.html" data-en="Catalog">الكتالوج</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-en="Follow us">تابعنا</h2>
+        <ul>
+          <li><a href="https://www.youtube.com/channel/UC2aAmFStPB9WsF2wnWw0W8w" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/apxparts/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@apx.parts" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.facebook.com/groups/1738131781154179" target="_blank" rel="noopener" data-en="Facebook group">جروب فيسبوك</a></li>
+          <!-- ===== FACEBOOK PAGE LINK: replace PAGE_URL, then remove these comment marks =====
+          <li><a href="PAGE_URL" target="_blank" rel="noopener">Facebook</a></li>
+          ===== END FACEBOOK PAGE SPOT ===== -->
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="contact-bar">
+  <a class="btn btn--red" href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a>
+  <a class="btn" href="tel:+201070606022" data-en="Call">اتصال</a>
+</div>
+
+<script>
+(function(){
+  var d=document,h=d.documentElement,wa='https://wa.me/201070606022',partName=null;
+  var categories={
+    engine:['الموتور','Engine'],fuel:['دورة الوقود','Fuel system'],
+    suspension:['العفشة والمساعدين','Suspension'],cooling:['دورة التبريد','Cooling'],
+    body:['الأبواب والكوالين','Body and locks'],brakes:['الفرامل','Brakes']
+  };
+  function all(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+  function id(x){return d.getElementById(x)}
+  function t(ar,en){return h.lang==='en'?en:ar}
+
+  function setTitle(){
+    var name=partName?(h.lang==='en'?partName.dataset.en:partName.dataset.ar||partName.textContent):t('تفاصيل القطعة','Part details');
+    d.title=name+' | APX Parts';
+  }
+  function setLang(l){
+    h.lang=l;h.dir=l==='en'?'ltr':'rtl';
+    all('[data-en]').forEach(function(e){
+      if(e.dataset.ar===undefined)e.dataset.ar=e.textContent;
+      e.textContent=l==='en'?e.dataset.en:e.dataset.ar;
+    });
+    id('lang').textContent=l==='en'?'العربية':'English';
+    setTitle();
+    try{localStorage.setItem('apx-lang',l)}catch(e){}
+  }
+  id('lang').addEventListener('click',function(){setLang(h.lang==='en'?'ar':'en')});
+  try{if(localStorage.getItem('apx-lang')==='en')setLang('en')}catch(e){}
+
+  var toggle=d.querySelector('.nav-toggle'),nav=id('nav');
+  function menu(open){toggle.setAttribute('aria-expanded',open);nav.classList.toggle('is-open',open)}
+  toggle.addEventListener('click',function(){menu(toggle.getAttribute('aria-expanded')!=='true')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('is-open')){menu(false);toggle.focus()}});
+
+  d.addEventListener('click',function(e){
+    var ask=e.target.closest('.ask');
+    if(!ask)return;
+    if(!ask.dataset.arHref)ask.dataset.arHref=ask.getAttribute('href');
+    if(h.lang!=='en'){ask.setAttribute('href',ask.dataset.arHref);return}
+    var box=ask.closest('.card,.product-info'),engine=box.querySelector('.card-engine');
+    ask.href=wa+'?text='+encodeURIComponent(
+      'Price and availability, please: '+box.querySelector('.n').textContent+(engine?' '+engine.textContent:'')+
+      ' - '+all('.card-fits li',box).map(function(li){return li.textContent}).join(', ')+
+      ' - Part no. '+box.querySelector('.card-pn').dataset.partNumber+'\nVIN: '
+    );
+  });
+
+  function requested(){
+    var q=new URLSearchParams(location.search).get('p');
+    var m=/^p?(\d+)$/.exec(q!==null?q:location.hash.slice(1));
+    return m?'p'+m[1]:null;
+  }
+  function show(x){id('loading').hidden=true;id(x).hidden=false}
+  function missing(){
+    var robots=d.createElement('meta');
+    robots.name='robots';robots.content='noindex';
+    d.head.appendChild(robots);
+    show('missing');
+  }
+  function watch(img){
+    img.addEventListener('error',function(){img.parentNode.classList.add('is-broken')});
+    img.addEventListener('load',function(){img.parentNode.classList.remove('is-broken')});
+  }
+
+  function gallery(card,label){
+    var sources=all('.thumb',card).map(function(a){return a.getAttribute('href')});
+    if(!sources.length)sources=[card.querySelector('.card-photo img').getAttribute('src')];
+    var main=id('main-img'),strip=id('thumbs');
+    watch(main);
+    main.alt=label;
+    main.src=sources[0];
+    if(sources.length<2){strip.hidden=true;return}
+    sources.forEach(function(src,i){
+      var a=d.createElement('a'),img=d.createElement('img');
+      a.className='thumb';a.href=src;
+      a.setAttribute('aria-label','صورة '+(i+1));
+      if(!i)a.setAttribute('aria-current','true');
+      img.src=src;img.alt='';
+      a.appendChild(img);
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        main.src=src;
+        all('.thumb',strip).forEach(function(x){x.removeAttribute('aria-current')});
+        a.setAttribute('aria-current','true');
+      });
+      strip.appendChild(a);
+    });
+  }
+
+  function related(cards,current){
+    var list=id('related');
+    cards.forEach(function(source){
+      if(source===current||source.dataset.cat!==current.dataset.cat)return;
+      var card=d.importNode(source,true),url='product.html?p='+source.id.slice(1);
+      card.removeAttribute('id');
+      var thumbs=card.querySelector('.card-thumbs');
+      if(thumbs)thumbs.remove();
+      var photo=card.querySelector('.card-photo'),img=photo.querySelector('img');
+      photo.href=url;img.loading='lazy';watch(img);
+      var name=card.querySelector('.n'),link=d.createElement('a');
+      link.href=url;link.className='n';link.textContent=name.textContent;
+      link.setAttribute('data-en',name.getAttribute('data-en'));
+      name.replaceWith(link);
+      list.appendChild(card);
+    });
+    id('more').hidden=!list.children.length;
+  }
+
+  function render(doc,key){
+    var cards=Array.prototype.slice.call(doc.querySelectorAll('li.card'));
+    var card=cards.filter(function(c){return c.id===key})[0];
+    if(!card){missing();return}
+
+    var source=card.querySelector('.n'),english=card.querySelector('.card-en').textContent;
+    partName=id('name');
+    partName.textContent=source.textContent;
+    partName.setAttribute('data-en',source.getAttribute('data-en'));
+    id('name-en').textContent=english;
+
+    var info=id('info');
+    ['.card-engine','.card-pn'].forEach(function(s){
+      var el=card.querySelector(s);
+      if(el)info.appendChild(d.importNode(el,true));
+    });
+    var heading=d.createElement('h2');
+    heading.textContent='الموديلات المسجلة';
+    heading.setAttribute('data-en','Listed for');
+    info.appendChild(heading);
+    info.appendChild(d.importNode(card.querySelector('.card-fits'),true));
+    info.appendChild(d.importNode(card.querySelector('.card-vin'),true));
+    var ask=d.importNode(card.querySelector('.ask'),true);
+    ask.className='btn btn--red btn--block ask';
+    info.appendChild(ask);
+
+    var category=categories[card.dataset.cat];
+    if(category){
+      var crumb=id('crumb-cat');
+      crumb.href=id('more-link').href='catalog.html?cat='+card.dataset.cat;
+      crumb.textContent=category[0];
+      crumb.setAttribute('data-en',category[1]);
+      delete crumb.dataset.ar;
+    }
+
+    var canonical=d.createElement('link');
+    canonical.rel='canonical';
+    canonical.href='https://apxparts.github.io/product.html?p='+key.slice(1);
+    d.head.appendChild(canonical);
+
+    gallery(card,source.textContent+' '+english);
+    related(cards,card);
+    show('product');
+    setLang(h.lang);
+  }
+
+  window.addEventListener('hashchange',function(){if(requested())location.reload()});
+
+  var key=requested();
+  if(!key){missing();return}
+  fetch('catalog.html')
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})
+    .then(function(html){render(new DOMParser().parseFromString(html,'text/html'),key)})
+    .catch(function(){show('failed')});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>APX Parts | قطع غيار رينج روفر ولاند روفر وجاكوار</title>
+<meta name="description" content="قطع غيار رينج روفر ولاند روفر وجاكوار. جملة وقطاعي في كل مصر. Range Rover, Land Rover and Jaguar spare parts.">
+<link rel="canonical" href="https://apxparts.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apxparts.github.io/">
+<meta property="og:title" content="APX Parts | Range Rover, Land Rover &amp; Jaguar parts">
+<meta property="og:description" content="قطع غيار رينج روفر ولاند روفر وجاكوار. جملة وقطاعي في كل مصر.">
+<meta property="og:image" content="https://apxparts.github.io/4-radiator-a.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M3 21L29 10' stroke='%23c8102e' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-style='italic' font-size='14' text-anchor='middle' fill='%23dde0e3'%3EAPX%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="index.html" aria-label="APX Parts">
+      <svg viewBox="0 0 128 40" role="img" aria-hidden="true">
+        <text x="2" y="28" font-family="Arial,sans-serif" font-size="30" font-weight="900" font-style="italic" fill="#dde0e3">APX</text>
+        <path d="M0 25Q40 12 82 14Q42 17 0 25Z" fill="#c8102e"/>
+        <text x="76" y="28" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#b9bec4">PARTS</text>
+
+      </svg>
+    </a>
+    <div class="header-tools">
+      <button class="lang" type="button" id="lang">English</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة / Menu"><span></span></button>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="catalog.html" data-en="Catalog">الكتالوج</a>
+      <a href="#vehicles" data-en="Your car">سيارتك</a>
+      <a href="#service" data-en="Home maintenance">صيانة أمام منزلك</a>
+      <a href="#contact" data-en="Contact">تواصل معنا</a>
+      <a class="btn btn--red btn--small" href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero hero--video">
+  <video class="hero-bg" autoplay muted loop playsinline poster="hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="hero-loop.mp4" type="video/mp4"></video>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-en="Range Rover, Land Rover and Jaguar spare parts">قطع غيار رينج روفر ولاند روفر وجاكوار</h1>
+      <p class="hero-lead" data-en="Wholesale and retail across Egypt. We confirm fitment by your chassis number (VIN).">جملة وقطاعي في كل مصر. نؤكد توافق القطعة برقم الشاسيه.</p>
+      <div class="hero-actions">
+        <a class="btn btn--red" href="catalog.html" data-en="Browse the catalog">تصفح الكتالوج</a>
+        <a class="btn" href="tel:+201070606022" data-en="Call 01070606022">اتصل 01070606022</a>
+      </div>
+      <form class="vin" id="vin-form" novalidate>
+        <label for="vin" data-en="Send us your chassis number">أرسل لنا رقم الشاسيه</label>
+        <div class="vin-row">
+          <input class="vin-input" id="vin" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="رقم الشاسيه (17 خانة)" data-ph-en="VIN (17 characters)" aria-describedby="vin-hint">
+          <button class="btn btn--red" data-en="Send on WhatsApp">أرسل على واتساب</button>
+        </div>
+
+        <p class="vin-hint" id="vin-hint" data-en="You will find it on the car licence.">تجده في رخصة السيارة.</p>
+        <p class="vin-hint" id="vin-error" role="alert" hidden data-en="Please enter all 17 letters and numbers.">اكتب الـ17 حرفًا ورقمًا كاملة.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section--mist" id="vehicles">
+  <div class="wrap">
+    <div class="section-head"><h2 data-en="Choose your car">اختر سيارتك</h2></div>
+    <div class="vehicles">
+      <button class="vehicle" type="button" data-brand="rr" aria-pressed="true"><span data-en="Range Rover">رينج روفر</span><small data-en="31 parts">31 قطعة</small></button>
+      <button class="vehicle" type="button" data-brand="lr" aria-pressed="false"><span data-en="Land Rover">لاند روفر</span><small data-en="17 parts">17 قطعة</small></button>
+      <button class="vehicle" type="button" data-brand="jag" aria-pressed="false"><span data-en="Jaguar">جاكوار</span><small data-en="8 parts">8 قطع</small></button>
+    </div>
+    <div class="models" data-models="rr">
+      <a class="chip" href="catalog.html?brand=range-rover" data-en="All Range Rover">كل رينج روفر</a>
+      <a class="chip" href="catalog.html?model=l405">L405</a>
+      <a class="chip" href="catalog.html?model=sport-l494" data-en="Sport L494">سبورت L494</a>
+      <a class="chip" href="catalog.html?model=sport-l320" data-en="Sport L320">سبورت L320</a>
+      <a class="chip" href="catalog.html?model=sport" data-en="Sport (other listings)">سبورت (قطع أخرى)</a>
+      <a class="chip" href="catalog.html?model=velar" data-en="Velar">فيلار</a>
+      <a class="chip" href="catalog.html?model=evoque" data-en="Evoque">إيفوك</a>
+    </div>
+    <div class="models" data-models="lr">
+      <a class="chip" href="catalog.html?brand=land-rover" data-en="All Land Rover">كل لاند روفر</a>
+      <a class="chip" href="catalog.html?model=defender" data-en="Defender">ديفندر</a>
+      <a class="chip" href="catalog.html?model=discovery-4" data-en="Discovery 4">ديسكفري 4</a>
+
+      <a class="chip" href="catalog.html?model=discovery-5" data-en="Discovery 5">ديسكفري 5</a>
+      <a class="chip" href="catalog.html?model=discovery-sport" data-en="Discovery Sport">ديسكفري سبورت</a>
+      <a class="chip" href="catalog.html?model=freelander-2" data-en="Freelander 2">فريلاندر 2</a>
+    </div>
+    <div class="models" data-models="jag">
+      <a class="chip" href="catalog.html?brand=jaguar" data-en="All Jaguar">كل جاكوار</a>
+      <a class="chip" href="catalog.html?model=f-pace">F-Pace</a>
+      <a class="chip" href="catalog.html?model=xe">XE</a>
+      <a class="chip" href="catalog.html?model=xf">XF</a>
+      <a class="chip" href="catalog.html?model=xj">XJ</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2 data-en="Part categories">أقسام قطع الغيار</h2></div>
+    <div class="cats">
+      <a class="cat" href="catalog.html?cat=engine"><strong data-en="Engine">الموتور</strong><span class="cat-count" data-en="10 parts">10 قطع</span></a>
+      <a class="cat" href="catalog.html?cat=fuel"><strong data-en="Fuel system">دورة الوقود</strong><span class="cat-count" data-en="6 parts">6 قطع</span></a>
+      <a class="cat" href="catalog.html?cat=suspension"><strong data-en="Suspension">العفشة والمساعدين</strong><span class="cat-count" data-en="6 parts">6 قطع</span></a>
+      <a class="cat" href="catalog.html?cat=cooling"><strong data-en="Cooling">دورة التبريد</strong><span class="cat-count" data-en="5 parts">5 قطع</span></a>
+      <a class="cat" href="catalog.html?cat=body"><strong data-en="Body and locks">الأبواب والكوالين</strong><span class="cat-count" data-en="4 parts">4 قطع</span></a>
+      <a class="cat" href="catalog.html?cat=brakes"><strong data-en="Brakes">الفرامل</strong><span class="cat-count" data-en="2 parts">قطعتان</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--mist">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-en="From the catalog">من الكتالوج</h2>
+
+      <a class="text-link" href="catalog.html" data-en="All 33 parts">كل القطع (33)</a>
+    </div>
+    <ul class="parts parts--featured">
+      <li class="card">
+        <a class="card-photo" href="catalog.html#p1"><img src="4-radiator-a.jpg" alt="رادياتير Radiator" loading="lazy"></a>
+        <div class="card-thumbs">
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="4-radiator-a.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="6-radiator-b.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p1" data-en="Radiator">رادياتير</a><span class="card-en" lang="en">Radiator</span></h3>
+          <ul class="card-fits"><li data-en="Range Rover L405">رينج روفر L405</li><li data-en="Range Rover Sport L494">رينج روفر سبورت L494</li><li data-en="Discovery 5">ديسكفري 5</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+      <li class="card">
+        <a class="card-photo" href="catalog.html#p10"><img src="20-p09-1.jpg" alt="طلمبة مياه Water Pump" loading="lazy"></a>
+        <div class="card-thumbs">
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="20-p09-1.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="21-p09-2.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="3"><img src="22-p09-3.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p10" data-en="Water Pump">طلمبة مياه</a><span class="card-en" lang="en">Water Pump</span></h3>
+          <span class="card-engine" data-en="Petrol 2.0 Ingenium">بنزين 2.0 إنجينيوم</span>
+          <ul class="card-fits"><li data-en="Defender">ديفندر</li><li data-en="Discovery 5">ديسكفري 5</li><li data-en="Discovery Sport">ديسكفري سبورت</li><li data-en="Range Rover Sport">رينج روفر سبورت</li><li data-en="Range Rover Velar">رينج روفر فيلار</li><li data-en="Jaguar F-Pace">جاكوار F-Pace</li><li data-en="Jaguar XE">جاكوار XE</li><li data-en="Jaguar XF">جاكوار XF</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+      <li class="card">
+
+        <a class="card-photo" href="catalog.html#p5"><img src="7-p04-1.jpg" alt="كالون باب أمامي يمين Front Right Door Latch" loading="lazy"></a>
+        <div class="card-thumbs">
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="7-p04-1.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="8-p04-2.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="3"><img src="9-p04-3.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="4"><img src="10-p04-4.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="5"><img src="25-q25-1.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p5" data-en="Front Right Door Latch">كالون باب أمامي يمين</a><span class="card-en" lang="en">Front Right Door Latch</span></h3>
+          <ul class="card-fits"><li data-en="Range Rover L405">رينج روفر L405</li><li data-en="Range Rover Sport L494">رينج روفر سبورت L494</li><li data-en="Jaguar XJ">جاكوار XJ</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+      <li class="card">
+        <a class="card-photo" href="catalog.html#p7"><img src="13-p06-1.jpg" alt="مساعد أمامي يسار Front Left Shock Absorber" loading="lazy"></a>
+        <div class="card-thumbs">
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="13-p06-1.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="14-p06-2.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="3"><img src="15-p06-3.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p7" data-en="Front Left Shock Absorber">مساعد أمامي يسار</a><span class="card-en" lang="en">Front Left Shock Absorber</span></h3>
+          <ul class="card-fits"><li data-en="Range Rover Velar">رينج روفر فيلار</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+      <li class="card">
+        <a class="card-photo" href="catalog.html#p2"><img src="1-p01-1.jpg" alt="طلمبة وقود Fuel Pump" loading="lazy"></a>
+        <div class="card-thumbs">
+
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="1-p01-1.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="2-p01-2.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="3"><img src="24-q24-1.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p2" data-en="Fuel Pump">طلمبة وقود</a><span class="card-en" lang="en">Fuel Pump</span></h3>
+          <span class="card-engine" data-en="Diesel 2.2">ديزل 2.2</span>
+          <ul class="card-fits"><li data-en="Range Rover Evoque">رينج روفر إيفوك</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+      <li class="card">
+        <a class="card-photo" href="catalog.html#p4"><img src="5-p03-1.jpg" alt="بالون هواء خلفي يمين Rear Right Air Spring" loading="lazy"></a>
+        <div class="card-thumbs">
+          <button class="thumb" type="button" aria-label="1" aria-current="true"><img src="5-p03-1.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" type="button" aria-label="2"><img src="6-p03-2.jpg" alt="" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name"><a href="catalog.html#p4" data-en="Rear Right Air Spring">بالون هواء خلفي يمين</a><span class="card-en" lang="en">Rear Right Air Spring</span></h3>
+          <ul class="card-fits"><li data-en="Range Rover Sport L494">رينج روفر سبورت L494</li></ul>
+          <p class="card-pn" data-part-number="" hidden></p>
+          <div class="card-actions"><a class="btn btn--red btn--small ask" href="https://wa.me/201070606022" data-en="Ask on WhatsApp">اطلب على واتساب</a></div>
+        </div>
+      </li>
+    </ul>
+    <p class="notice" data-en="Fitment varies by engine and model year. Confirm with your VIN before ordering.">التوافق يختلف حسب المحرك وسنة الصنع. أكد برقم الشاسيه قبل الطلب.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <div class="section-head"><h2 data-en="Why APX Parts">لماذا APX Parts</h2></div>
+    <ul class="facts">
+      <li><h3 data-en="Range Rover, Land Rover and Jaguar spare parts">قطع غيار رينج روفر ولاند روفر وجاكوار</h3><p data-en="We do not work on other brands.">لا نعمل في ماركات أخرى.</p></li>
+      <li><h3 data-en="Checked against your VIN">تأكيد برقم الشاسيه</h3><p data-en="We confirm fitment with you before you order.">نؤكد معك التوافق قبل الطلب.</p></li>
+      <li><h3 data-en="Wholesale and retail">جملة وقطاعي</h3><p data-en="For workshops, traders and car owners across Egypt.">للورش والتجار وأصحاب السيارات في كل مصر.</p></li>
+      <li><h3 data-en="Phone answered 24 hours">نرد على الهاتف 24 ساعة</h3><p data-en="Call or message 01070606022.">اتصل أو راسلنا على 01070606022.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--dark" id="inquiry">
+  <div class="wrap split">
+    <div class="section-head">
+      <h2 data-en="Ask for a part">اسأل عن قطعة</h2>
+      <p data-en="Fill in what you know. It opens as a ready WhatsApp message.">اكتب ما تعرفه، وستفتح رسالة واتساب جاهزة.</p>
+    </div>
+    <form class="form" id="ask-form" novalidate>
+      <div class="field full"><label for="f-part" data-en="Part needed">القطعة المطلوبة</label><input id="f-part" name="part" required><span class="error" role="alert" hidden data-en="Enter the part you need.">اكتب اسم القطعة.</span></div>
+      <div class="field"><label for="f-model" data-en="Car model">موديل السيارة</label><input id="f-model" name="model"></div>
+      <div class="field"><label for="f-year" data-en="Year">سنة الصنع</label><input id="f-year" name="year" inputmode="numeric" maxlength="4"></div>
+      <div class="field full"><label for="f-vin" data-en="VIN (optional)">رقم الشاسيه (اختياري)</label><input id="f-vin" name="vin" maxlength="20" autocomplete="off"></div>
+      <button class="btn btn--red full" data-en="Send on WhatsApp">أرسل على واتساب</button>
+    </form>
+  </div>
+</section>
+
+<section class="section section--mist" id="service">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-en="Maintenance at your door">صيانة أمام منزلك</h2>
+      <p data-en="Send your car model, year, VIN, location and preferred time. We reply to confirm the booking.">ابعت لنا موديل السيارة والسنة ورقم الشاسيه وموقعك والموعد المناسب، ونرد عليك لتأكيد الحجز.</p>
+    </div>
+
+    <a class="btn btn--red" id="book" href="https://wa.me/201070606022" data-en="Book on WhatsApp">احجز على واتساب</a>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head"><h2 data-en="Contact us">تواصل معنا</h2><p data-en="Phone and WhatsApp on one number.">رقم واحد للاتصال وواتساب.</p></div>
+    <a class="phone" href="tel:+201070606022">01070606022</a>
+    <div class="hero-actions">
+      <a class="btn btn--red" href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a>
+      <a class="btn" href="tel:+201070606022" data-en="Call">اتصال</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2 lang="en">APX Parts</h2>
+        <p data-en="Range Rover, Land Rover and Jaguar parts. Wholesale and retail across Egypt.">أبكس بارتس: قطع غيار رينج روفر ولاند روفر وجاكوار. جملة وقطاعي في كل مصر.</p>
+        <p><a href="https://apxparts.github.io/" class="ltr">apxparts.github.io</a></p>
+      </div>
+      <div>
+        <h2 data-en="Contact">تواصل</h2>
+        <ul>
+          <li><a href="tel:+201070606022" class="ltr">01070606022</a></li>
+          <li><a href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a></li>
+          <li><a href="catalog.html" data-en="Catalog">الكتالوج</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 data-en="Follow us">تابعنا</h2>
+        <ul>
+          <li><a href="https://www.youtube.com/channel/UC2aAmFStPB9WsF2wnWw0W8w" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/apxparts/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@apx.parts" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.facebook.com/groups/1738131781154179" target="_blank" rel="noopener" data-en="Facebook group">جروب فيسبوك</a></li>
+          <!-- ===== FACEBOOK PAGE LINK: replace PAGE_URL, then remove these comment marks =====
+          <li><a href="PAGE_URL" target="_blank" rel="noopener">Facebook</a></li>
+          ===== END FACEBOOK PAGE SPOT ===== -->
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="contact-bar">
+  <a class="btn btn--red" href="https://wa.me/201070606022" data-en="WhatsApp">واتساب</a>
+  <a class="btn" href="tel:+201070606022" data-en="Call">اتصال</a>
+</div>
+
+<script>
+(function(){
+  var d=document,h=d.documentElement,wa='https://wa.me/201070606022';
+  function all(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+  function t(ar,en){return h.lang==='en'?en:ar}
+  function link(lines){return wa+'?text='+encodeURIComponent(lines.join('\n'))}
+
+  function setLang(l){
+    h.lang=l;h.dir=l==='en'?'ltr':'rtl';
+    all('[data-en]').forEach(function(e){
+
+      if(e.dataset.ar===undefined)e.dataset.ar=e.textContent;
+      e.textContent=l==='en'?e.dataset.en:e.dataset.ar;
+    });
+    all('[data-ph-en]').forEach(function(e){
+      if(!e.dataset.phAr)e.dataset.phAr=e.placeholder;
+      e.placeholder=l==='en'?e.dataset.phEn:e.dataset.phAr;
+    });
+    d.getElementById('lang').textContent=l==='en'?'العربية':'English';
+    d.title=t('APX Parts | قطع غيار رينج روفر ولاند روفر وجاكوار','APX Parts | Range Rover, Land Rover & Jaguar parts');
+    try{localStorage.setItem('apx-lang',l)}catch(e){}
+  }
+  d.getElementById('lang').addEventListener('click',function(){setLang(h.lang==='en'?'ar':'en')});
+  try{if(localStorage.getItem('apx-lang')==='en')setLang('en')}catch(e){}
+
+  var toggle=d.querySelector('.nav-toggle'),nav=d.getElementById('nav');
+  function menu(open){toggle.setAttribute('aria-expanded',open);nav.classList.toggle('is-open',open)}
+  toggle.addEventListener('click',function(){menu(toggle.getAttribute('aria-expanded')!=='true')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('is-open')){menu(false);toggle.focus()}});
+
+  function brand(b){
+    all('.vehicle').forEach(function(v){v.setAttribute('aria-pressed',v.dataset.brand===b)});
+    all('[data-models]').forEach(function(m){m.hidden=m.dataset.models!==b});
+  }
+  all('.vehicle').forEach(function(v){v.addEventListener('click',function(){brand(v.dataset.brand)})});
+  brand('rr');
+
+  all('.card').forEach(function(card){
+    var main=card.querySelector('.card-photo img'),thumbs=all('.thumb',card);
+    thumbs.forEach(function(b){b.addEventListener('click',function(){
+      main.src=b.querySelector('img').getAttribute('src');
+      main.parentNode.classList.remove('is-broken');
+
+      thumbs.forEach(function(x){x.removeAttribute('aria-current')});
+      b.setAttribute('aria-current','true');
+    })});
+    var pn=card.querySelector('.card-pn');
+    if(pn.dataset.partNumber){pn.textContent=pn.dataset.partNumber;pn.hidden=false}
+    var ask=card.querySelector('.ask');
+    ask.addEventListener('click',function(){
+      var engine=card.querySelector('.card-engine');
+      ask.href=link([
+        t('أريد السعر والتوافر: ','Price and availability, please: ')+card.querySelector('.card-name a').textContent+
+        (engine?' '+engine.textContent:'')+' - '+all('.card-fits li',card).map(function(li){return li.textContent}).join(t('، ',', ')),
+        t('رقم الشاسيه: ','VIN: ')
+      ]);
+    });
+  });
+
+  all('.card-photo img,.hero-media img').forEach(function(img){
+    function fail(){img.parentNode.classList.add('is-broken')}
+    img.addEventListener('error',fail);
+    if(img.complete&&!img.naturalWidth&&img.loading!=='lazy')fail();
+  });
+
+  d.getElementById('vin-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=d.getElementById('vin'),v=input.value.replace(/[\s-]/g,'').toUpperCase(),ok=/^[A-Z0-9]{17}$/.test(v);
+    d.getElementById('vin-error').hidden=ok;
+    input.setAttribute('aria-invalid',!ok);
+    if(ok)location.href=link([t('السلام عليكم، أريد قطعة غيار.','Hello, I need a spare part.'),t('رقم الشاسيه: ','VIN: ')+v,t('القطعة المطلوبة: ','Part needed: ')]);
+    else input.focus();
+  });
+
+  d.getElementById('ask-form').addEventListener('submit',function(e){
+
+    e.preventDefault();
+    var f=e.target.elements,ok=f.part.value.trim()!=='';
+    f.part.setAttribute('aria-invalid',!ok);
+    f.part.parentNode.querySelector('.error').hidden=ok;
+    if(!ok){f.part.focus();return}
+    location.href=link([
+      t('القطعة المطلوبة: ','Part needed: ')+f.part.value.trim(),
+      t('موديل السيارة: ','Car model: ')+f.model.value.trim(),
+      t('السنة: ','Year: ')+f.year.value.trim(),
+      t('رقم الشاسيه: ','VIN: ')+f.vin.value.trim().toUpperCase()
+    ]);
+  });
+
+  var book=d.getElementById('book');
+  book.addEventListener('click',function(){
+    book.href=link([t('السلام عليكم، أريد حجز صيانة أمام المنزل.','Hello, I would like to book home maintenance.'),t('موديل السيارة: ','Car model: '),t('السنة: ','Year: '),t('رقم الشاسيه: ','VIN: '),t('الموقع: ','Location: '),t('الموعد المفضل: ','Preferred time: ')]);
+  });
+})();
+</script>
+</body>
+</html>
