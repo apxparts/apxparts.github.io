@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apxparts.github.io/sitemap.xml
