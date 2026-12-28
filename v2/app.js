@@ -239,6 +239,39 @@
   }
 
   /* ---------- Product detail ---------- */
+  /* ---------- Per-product head tags (title, canonical, og) ---------- */
+  function upsertMeta(attr, key, content) {
+    var n = document.head.querySelector('meta[' + attr + '="' + key + '"]');
+    if (!n) { n = document.createElement("meta"); n.setAttribute(attr, key); document.head.appendChild(n); }
+    n.setAttribute("content", content);
+  }
+  function setProductMeta(p) {
+    var url = "https://apxparts.github.io" + location.pathname + "?id=" + encodeURIComponent(p.id);
+    var title = loc(p.name) + " | APX Parts";
+    var desc = loc(p.name) + (p.fits.length ? " - " + p.fits.map(loc).join(t("، ", ", ")) : "");
+    document.title = title;
+    var c = document.head.querySelector('link[rel="canonical"]');
+    if (!c) { c = document.createElement("link"); c.setAttribute("rel", "canonical"); document.head.appendChild(c); }
+    c.setAttribute("href", url);
+    upsertMeta("name", "description", desc);
+    upsertMeta("property", "og:title", title);
+    upsertMeta("property", "og:description", desc);
+    upsertMeta("property", "og:url", url);
+    upsertMeta("property", "og:type", "product");
+    upsertMeta("property", "og:image", new URL(p.images[0], location.href).href);
+  }
+
+  /* ---------- Related parts on the product page ---------- */
+  function renderRelated(p) {
+    var box = $("#more"), list = $("#related");
+    if (!box || !list) return;
+    var rel = products.filter(function (x) { return x.id !== p.id && x.category === p.category; }).slice(0, 4);
+    list.replaceChildren.apply(list, rel.map(function (x) { return card(x, "h3"); }));
+    var link = $("#more-link");
+    if (link) link.href = "catalog.html?category=" + encodeURIComponent(p.category);
+    box.hidden = rel.length === 0;
+  }
+
   function initDetail() {
     var box = $("#product-detail");
     if (!box) return;
@@ -246,6 +279,7 @@
 
     var p = products.find(function (x) { return x.id === id; });
     renderers.push(function () {
+      var more = $("#more"); if (more) more.hidden = true;
       if ($("#load-error")) $("#load-error").hidden = hasData;
       if ($("#not-found")) $("#not-found").hidden = !hasData || !!p;
       box.hidden = !p;
@@ -272,9 +306,8 @@
           el("p", { "class": "notice" }, t("يجب تأكيد التوافق برقم الشاسيه قبل الطلب.", "Fitment must be confirmed with your VIN before ordering.")),
           el("div", { "class": "actions" }, orderButton(p),
             el("a", { "class": "btn", href: "inquiry.html?part=" + encodeURIComponent(p.id) }, t("استفسار برقم الشاسيه", "VIN inquiry")))));
-      document.title = loc(p.name) + " | APX Parts";
-      var meta = $('meta[name="description"]');
-      if (meta) meta.content = loc(p.name) + " - " + p.fits.map(loc).join(t("، ", ", "));
+      setProductMeta(p);
+      renderRelated(p);
     });
 
   }
