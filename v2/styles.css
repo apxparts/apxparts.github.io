@@ -242,3 +242,45 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
 #hero-vin-error{color:var(--red-light)}
 .filter-actions{display:flex;flex-wrap:wrap;gap:8px}
 @media (max-width:560px){.vin-row{flex-direction:column}}
+
+/* Round 1 design pass: vehicle tiles, rhythm, brand cells */
+.vehicle{position:relative;overflow:hidden;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.vehicle::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,var(--red) 0 60%,var(--muted) 60%);opacity:.55;transition:opacity .18s ease}
+.vehicle:hover{transform:translateY(-2px);border-color:var(--red);background:var(--coal)}
+.vehicle:hover::before{opacity:1}
+.vehicle span{font-size:1.05rem;letter-spacing:.01em}
+.vehicle small{display:flex;align-items:center;gap:6px}
+.vehicle small::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);flex:none}
+#vehicles{padding-block:calc(var(--space) * .75) 0}
+#vehicles .models{margin-top:18px}
+.brand small{display:block;margin-top:6px;color:var(--muted);font-size:.78rem;font-weight:400}
+@media (max-width:640px){
+  .vehicle{padding:16px}
+  .vehicle span{font-size:1rem}
+}
+
+/* ChatGPT review round: cards, placeholder caption, brands, counts, mobile */
+.card-img{position:relative;display:block}
+.ph-note{position:absolute;inset-inline:0;bottom:12px;text-align:center;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8b929c;pointer-events:none}
+.gallery-frame{position:relative;background:var(--coal);border-radius:var(--r)}
+.gallery-frame .ph-note{bottom:16px}
+.card h2 a,.card h3 a{text-decoration:none}
+.card h2 a:hover,.card h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.card{height:100%}
+.card .btn{min-height:46px;display:flex;align-items:center;justify-content:center;padding-block:0}
+.card-actions{gap:10px}
+.vehicles-note{margin:14px 0 0;font-size:.82rem;color:var(--muted);max-width:62ch}
+.brands .brand{position:relative}
+.brands .brand .wordmark{color:#7d848e}
+.brands .brand small{color:#7d848e;letter-spacing:.02em}
+.brands .brand.is-stocked{background:linear-gradient(180deg,rgba(204,26,42,.10),transparent 70%)}
+.brands .brand.is-stocked .wordmark{color:var(--white)}
+.brands .brand.is-stocked small{color:var(--white)}
+.brands .brand.is-stocked::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:var(--red)}
+.brands .brand:not(.is-stocked):hover{background:var(--steel)}
+.brands .brand:not(.is-stocked):hover .wordmark{color:var(--silver)}
+@media (max-width:560px){
+  .products{grid-template-columns:1fr;gap:18px}
+  .products .card-img img{aspect-ratio:1}
+  .brands .brand{min-height:112px;gap:8px}
+}

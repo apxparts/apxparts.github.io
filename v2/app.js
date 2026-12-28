@@ -149,11 +149,19 @@
     return el("a", { "class": "btn btn-red", href: wa(orderText(p)), target: "_blank", rel: "noopener" },
       t("اطلب على واتساب", "Order on WhatsApp"));
   }
+  function isPlaceholder(src) { return /img-placeholder/.test(src || ""); }
+  function photoNote() {
+    return el("span", { "class": "ph-note" },
+      el("span", { "data-lang": "ar" }, "الصورة قادمة قريبًا"),
+      el("span", { "data-lang": "en" }, "PHOTO COMING SOON"));
+  }
   function card(p, heading) {
     var url = "product.html?id=" + encodeURIComponent(p.id);
     var img = el("img", { src: p.images[0], alt: loc(p.name), loading: "lazy", decoding: "async", width: "600", height: "600" });
+    var media = el("a", { "class": "card-img", href: url, tabindex: "-1", "aria-hidden": "true" }, img);
+    if (isPlaceholder(p.images[0])) media.append(photoNote());
     var li = el("li", { "class": "card" },
-      el("a", { "class": "card-img", href: url, tabindex: "-1", "aria-hidden": "true" }, img),
+      media,
       el("div", { "class": "card-body" },
         el(heading, {}, el("a", { href: url }, loc(p.name))),
         loc(p.note) ? el("p", {}, loc(p.note)) : null,
@@ -285,6 +293,9 @@
       box.hidden = !p;
       if (!p) return;
       var main = el("img", { "class": "gallery-main", src: p.images[0], alt: loc(p.name), width: "600", height: "600" });
+      var note = photoNote();
+      note.hidden = !isPlaceholder(p.images[0]);
+      var frame = el("div", { "class": "gallery-frame" }, main, note);
       var thumbs = el("div", { "class": "thumbs" });
       p.images.forEach(function (src, i) {
         var thumb = el("img", { src: src, alt: "" });
@@ -292,13 +303,14 @@
           "aria-label": t("صورة ", "Photo ") + (i + 1) }, thumb);
         b.addEventListener("click", function () {
           main.src = src;
+          note.hidden = !isPlaceholder(src);
           $$("button", thumbs).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
         });
         thumb.addEventListener("error", function () { b.remove(); });
         thumbs.append(b);
       });
       box.replaceChildren(
-        el("div", {}, main, p.images.length > 1 ? thumbs : null),
+        el("div", {}, frame, p.images.length > 1 ? thumbs : null),
         el("div", {},
           el("h1", {}, loc(p.name)),
           loc(p.note) ? el("p", {}, loc(p.note)) : null,
