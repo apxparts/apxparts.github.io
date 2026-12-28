@@ -317,7 +317,11 @@
           el("h2", {}, t("الموديلات", "Models")), fitList(p),
           el("p", { "class": "notice" }, t("يجب تأكيد التوافق برقم الشاسيه قبل الطلب.", "Fitment must be confirmed with your VIN before ordering.")),
           el("div", { "class": "actions" }, orderButton(p),
-            el("a", { "class": "btn", href: "inquiry.html?part=" + encodeURIComponent(p.id) }, t("استفسار برقم الشاسيه", "VIN inquiry")))));
+            el("a", { "class": "btn", href: "inquiry.html?part=" + encodeURIComponent(p.id) }, t("استفسار برقم الشاسيه", "VIN inquiry"))),
+          el("ol", { "class": "steps" },
+            el("li", {}, t("ابعت رقم الشاسيه على واتساب", "Send your VIN on WhatsApp")),
+            el("li", {}, t("نأكد التوافق والتوافر معك", "We confirm fitment and availability")),
+            el("li", {}, t("نجهز القطعة للاستلام أو الشحن", "We prepare the part for pickup or delivery")))));
       setProductMeta(p);
       renderRelated(p);
     });
@@ -492,7 +496,16 @@
         if (f.model.value.trim()) lines.push(t("الموديل: ", "Model: ") + f.model.value.trim());
         if (f.year.value.trim()) lines.push(t("السنة: ", "Year: ") + f.year.value.trim());
         if (vin) lines.push(t("رقم الشاسيه: ", "VIN: ") + vin);
-        window.open(wa(lines), "_blank", "noopener");
+        var url = wa(lines);
+        window.open(url, "_blank", "noopener");
+        var status = ask.querySelector(".ask-status");
+        if (!status) {
+          status = el("p", { "class": "success ask-status", role: "status" });
+          ask.append(status);
+        }
+        status.replaceChildren(
+          t("رسالتك جاهزة. اضغط إرسال داخل واتساب. لو لم يفتح: ", "Your message is ready. Press send in WhatsApp. If it did not open: "),
+          el("a", { href: url, target: "_blank", rel: "noopener" }, t("افتح واتساب", "open WhatsApp")));
       });
     }
   }
