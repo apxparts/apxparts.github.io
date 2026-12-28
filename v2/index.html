@@ -49,7 +49,8 @@
     </nav>
     <button type="button" class="lang" data-set-lang lang="en">English</button>
     <button type="button" class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="فتح القائمة" data-ar-label="فتح القائمة" data-en-label="Open menu">☰</button>
-  </div>
+    <a class="btn btn-red header-wa" href="https://wa.me/201070606022" target="_blank" rel="noopener"><span data-lang="ar">واتساب</span><span data-lang="en">WhatsApp</span></a>
+      </div>
 </header>
 
 <main id="main">
@@ -64,7 +65,25 @@
           <a class="btn btn-red" href="catalog.html"><span data-lang="ar">تصفح الكتالوج</span><span data-lang="en">Browse the catalog</span></a>
           <a class="btn" target="_blank" rel="noopener" href="https://wa.me/201070606022" data-wa data-wa-ar="السلام عليكم، أريد الاستفسار عن قطعة غيار." data-wa-en="Hello, I would like to ask about a spare part."><span data-lang="ar">استفسر على واتساب</span><span data-lang="en">Ask on WhatsApp</span></a>
         </div>
+
+        <form class="vin" id="hero-vin" novalidate>
+          <label for="hero-vin-input"><span data-lang="ar">أرسل لنا رقم الشاسيه</span><span data-lang="en">Send us your chassis number</span></label>
+          <div class="vin-row">
+            <input id="hero-vin-input" name="vin" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="رقم الشاسيه (17 خانة)" data-ar-placeholder="رقم الشاسيه (17 خانة)" data-en-placeholder="VIN (17 characters)">
+            <button class="btn btn-red" type="submit"><span data-lang="ar">أرسل على واتساب</span><span data-lang="en">Send on WhatsApp</span></button>
+          </div>
+          <p class="vin-hint"><span data-lang="ar">تجده في رخصة السيارة.</span><span data-lang="en">You will find it on the car licence.</span></p>
+          <p class="vin-hint" id="hero-vin-error" role="alert" hidden><span data-lang="ar">اكتب الـ17 حرفًا ورقمًا كاملة.</span><span data-lang="en">Please enter all 17 letters and numbers.</span></p>
+        </form>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="vehicles">
+    <div class="wrap">
+      <h2><span data-lang="ar">اختر سيارتك</span><span data-lang="en">Choose your car</span></h2>
+      <div class="vehicles" id="vehicle-buttons"></div>
+      <ul class="models" id="model-links"></ul>
     </div>
   </section>
 
@@ -149,7 +168,34 @@
     </div>
   </section>
 
-  <section class="section" id="contact">
+  
+  <section class="section section-alt" id="ask">
+    <div class="wrap">
+      <h2><span data-lang="ar">اسأل عن قطعة</span><span data-lang="en">Ask for a part</span></h2>
+      <p><span data-lang="ar">اكتب ما تعرفه، وستفتح رسالة واتساب جاهزة.</span><span data-lang="en">Fill in what you know. It opens as a ready WhatsApp message.</span></p>
+      <form class="form" id="ask-form" novalidate>
+        <div class="field full">
+          <label for="f-part"><span data-lang="ar">القطعة المطلوبة</span><span data-lang="en">Part needed</span></label>
+          <input id="f-part" name="part" required>
+        </div>
+        <div class="field">
+          <label for="f-model"><span data-lang="ar">موديل السيارة</span><span data-lang="en">Car model</span></label>
+          <input id="f-model" name="model">
+        </div>
+        <div class="field">
+          <label for="f-year"><span data-lang="ar">سنة الصنع</span><span data-lang="en">Year</span></label>
+          <input id="f-year" name="year" inputmode="numeric" maxlength="4">
+        </div>
+        <div class="field full">
+          <label for="f-vin"><span data-lang="ar">رقم الشاسيه (اختياري)</span><span data-lang="en">VIN (optional)</span></label>
+          <input id="f-vin" name="vin" maxlength="20" autocomplete="off">
+        </div>
+        <button class="btn btn-red full" type="submit"><span data-lang="ar">أرسل على واتساب</span><span data-lang="en">Send on WhatsApp</span></button>
+      </form>
+    </div>
+  </section>
+
+<section class="section" id="contact">
     <div class="wrap">
       <h2><span data-lang="ar">تواصل معنا</span><span data-lang="en">Contact us</span></h2>
       <p><span data-lang="ar">نرد على الهاتف 24 ساعة.</span><span data-lang="en">We answer the phone 24 hours a day.</span></p>
@@ -166,6 +212,7 @@
   <div class="wrap">
     <div>
       <h3>APX Parts</h3>
+      <p><a class="ltr" href="https://apxparts.github.io/">apxparts.github.io</a></p>
       <p><span data-lang="ar">أبكس بارتس لقطع الغيار، في كل مصر.</span><span data-lang="en">Spare parts, serving all of Egypt.</span></p>
     </div>
     <ul>

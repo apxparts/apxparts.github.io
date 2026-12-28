@@ -223,3 +223,22 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
   .hero-bg{display:none}
   .hero-video{background:#000 center/cover no-repeat url("hero-poster-clean.jpg")}
 }
+
+/* Restored features: header WhatsApp button, brand tiles, hero VIN, ask form, catalog buttons */
+.header-wa{margin-inline-start:8px;min-height:38px;padding:6px 14px;font-size:.9rem}
+@media (max-width:960px){.header-wa{display:none}}
+.vehicles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:0 0 24px}
+.vehicle{display:flex;flex-direction:column;gap:4px;padding:18px;border:1px solid var(--line);background:var(--steel);color:var(--white);text-decoration:none;border-radius:var(--r);font-weight:700}
+.vehicle:hover{border-color:var(--red)}
+.vehicle small{color:var(--muted);font-weight:400;font-size:.85rem}
+.models{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.models a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--silver);text-decoration:none}
+.models a:hover{border-color:var(--red);color:var(--white)}
+.vin{margin-top:22px;max-width:520px}
+.vin label{display:block;font-size:.9rem;color:var(--silver);margin-bottom:8px}
+.vin-row{display:flex;gap:8px}
+.vin-row input{flex:1;min-width:0;padding:12px 14px;background:var(--coal);color:var(--white);border:1px solid var(--line);border-radius:var(--r);font:inherit}
+.vin-hint{margin:8px 0 0;font-size:.8rem;color:var(--muted)}
+#hero-vin-error{color:var(--red-light)}
+.filter-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:560px){.vin-row{flex-direction:column}}

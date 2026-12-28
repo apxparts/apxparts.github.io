@@ -45,7 +45,8 @@
     </nav>
     <button type="button" class="lang" data-set-lang lang="en">English</button>
     <button type="button" class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="فتح القائمة" data-ar-label="فتح القائمة" data-en-label="Open menu">☰</button>
-  </div>
+    <a class="btn btn-red header-wa" href="https://wa.me/201070606022" target="_blank" rel="noopener"><span data-lang="ar">واتساب</span><span data-lang="en">WhatsApp</span></a>
+      </div>
 </header>
 
 <main id="main">
@@ -84,7 +85,11 @@
 
       <div class="toolbar">
         <p id="count" role="status" aria-live="polite"></p>
-        <button type="reset" form="filters" class="btn"><span data-lang="ar">مسح الفلاتر</span><span data-lang="en">Clear filters</span></button>
+        <div class="filter-actions">
+          <button type="submit" form="filters" class="btn btn-red" id="apply-filters"><span data-lang="ar">التصفية</span><span data-lang="en">Apply filters</span></button>
+          <button type="button" class="btn" id="show-parts"><span data-lang="ar">عرض القطع</span><span data-lang="en">Show parts</span></button>
+          <button type="reset" form="filters" class="btn"><span data-lang="ar">مسح الفلاتر</span><span data-lang="en">Clear filters</span></button>
+        </div>
       </div>
 
       <p class="notice"><span data-lang="ar">التوافق يختلف حسب المحرك وسنة الصنع. يجب تأكيده برقم الشاسيه قبل الطلب. القطع غير المسجل لها سنة تظهر مع أي سنة تختارها.</span><span data-lang="en">Fitment varies by engine and model year and must be confirmed with your VIN before ordering. Parts with no recorded year appear for any year you choose.</span></p>
@@ -108,6 +113,7 @@
   <div class="wrap">
     <div>
       <h3>APX Parts</h3>
+      <p><a class="ltr" href="https://apxparts.github.io/">apxparts.github.io</a></p>
       <p><span data-lang="ar">أبكس بارتس لقطع الغيار، في كل مصر.</span><span data-lang="en">Spare parts, serving all of Egypt.</span></p>
     </div>
     <ul>

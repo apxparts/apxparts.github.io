@@ -172,7 +172,7 @@
     var form = $("#filters");
     var params = new URLSearchParams(location.search);
     var f = { q: "", brand: "", model: "", year: "", category: "" };
-    if (form) ["brand", "model", "year", "category"].forEach(function (k) { f[k] = params.get(k) || ""; });
+    if (form) ["brand", "model", "year", "category"].forEach(function (k) { f[k] = params.get(k) || (k === "category" ? params.get("cat") : "") || ""; });
 
     function fill(name, items) {
       var select = form.elements[name];
@@ -421,10 +421,108 @@
     });
   }
 
+  /* ---------- Homepage: brand tiles with live counts and model links ---------- */
+  function initVehicles() {
+    var box = $("#vehicle-buttons");
+    if (!box) return;
+    renderers.push(function () {
+      box.replaceChildren.apply(box, STOCKED.map(function (b) {
+        var n = 0;
+        products.forEach(function (p) {
+          var hit = p.fits.some(function (f) { return f.brand === b; });
+          if (hit) n++;
+        });
+        return el("a", { "class": "vehicle", href: "catalog.html?brand=" + encodeURIComponent(b) },
+          el("span", {}, pair(BRANDS[b])),
+          el("small", {}, n ? t(n + " قطعة", n + (n === 1 ? " part" : " parts")) : t("بالاستفسار", "By inquiry")));
+      }));
+      var list = $("#model-links");
+      if (!list) return;
+      var seen = {}, links = [];
+      products.forEach(function (p) {
+        p.fits.forEach(function (f) {
+          var key = f.brand + "|" + f.en;
+          if (seen[key]) return;
+          seen[key] = 1;
+          links.push(el("li", {}, el("a", { href: "catalog.html?brand=" + encodeURIComponent(f.brand) + "&model=" + encodeURIComponent(f.en) }, loc(f))));
+        });
+      });
+      list.replaceChildren.apply(list, links);
+    });
+  }
+
+  /* ---------- Homepage: hero VIN form and ask-for-a-part form ---------- */
+  function vinValid(v) { return /^[A-HJ-NPR-Z0-9]{17}$/.test(v); }
+  function initHomeForms() {
+    var hero = $("#hero-vin");
+    if (hero) {
+      var input = $("#hero-vin-input"), err = $("#hero-vin-error");
+      hero.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var v = (input.value || "").replace(/\s/g, "").toUpperCase();
+        var ok = vinValid(v);
+        if (err) err.hidden = ok;
+        input.setAttribute("aria-invalid", ok ? "false" : "true");
+        if (!ok) { input.focus(); return; }
+        window.open(wa([t("استفسار برقم الشاسيه", "VIN inquiry"), t("رقم الشاسيه: ", "VIN: ") + v]), "_blank", "noopener");
+      });
+    }
+    var ask = $("#ask-form");
+    if (ask) {
+      ask.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var f = ask.elements;
+        var part = (f.part.value || "").trim();
+        if (!part) { f.part.setAttribute("aria-invalid", "true"); f.part.focus(); return; }
+        f.part.removeAttribute("aria-invalid");
+        var vin = (f.vin.value || "").replace(/\s/g, "").toUpperCase();
+        var lines = [t("استفسار عن قطعة غيار", "Spare part inquiry"), t("القطعة: ", "Part: ") + part];
+        if (f.model.value.trim()) lines.push(t("الموديل: ", "Model: ") + f.model.value.trim());
+        if (f.year.value.trim()) lines.push(t("السنة: ", "Year: ") + f.year.value.trim());
+        if (vin) lines.push(t("رقم الشاسيه: ", "VIN: ") + vin);
+        window.open(wa(lines), "_blank", "noopener");
+      });
+    }
+  }
+
+  /* ---------- Catalog: apply buttons, ?cat= alias, old #pN anchors ---------- */
+  function initCatalogExtras() {
+    var form = $("#filters");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var url = new URL(location.href);
+      $$("input[name], select[name]", form).forEach(function (i) {
+        if (i.value) url.searchParams.set(i.name, i.value); else url.searchParams.delete(i.name);
+      });
+      history.replaceState(null, "", url);
+      var list = $("#products");
+      if (list) list.scrollIntoView({ block: "start", behavior: "smooth" });
+    });
+    var show = $("#show-parts");
+    if (show) show.addEventListener("click", function () {
+      var list = $("#products");
+      if (list) list.scrollIntoView({ block: "start", behavior: "smooth" });
+    });
+  }
+  function catalogAliases() {
+    var hash = location.hash || "";
+    var m = hash.match(/^#p(\d{1,2})$/);
+    if (m) {
+      var id = "p" + (m[1].length < 2 ? "0" + m[1] : m[1]);
+      location.replace("product.html?id=" + id);
+    }
+  }
+
+
+  catalogAliases();
   initMenu();
   initList();
   initDetail();
   initForm();
+  initVehicles();
+  initHomeForms();
+  initCatalogExtras();
 
   var requested = new URLSearchParams(location.search).get("lang");
   var saved = null;
