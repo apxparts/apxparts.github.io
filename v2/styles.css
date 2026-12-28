@@ -172,9 +172,18 @@ textarea{min-height:120px;resize:vertical}
 
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
-
-
-
-
-
-
+
+/* Phones: docked WhatsApp bar, and compact two-column filters */
+@media (max-width:560px){
+  .wa-float{inset-inline:0;bottom:0;border-radius:0;min-height:52px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  body:has(.wa-float){padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+  .footer{padding-bottom:32px}
+  .filters{grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+}
+
+/* Phones: shorter header so the hero starts higher */
+@media (max-width:560px){
+  .header .wrap{min-height:56px;gap:8px}
+  .logo img{height:38px}
+  .lang,.menu-btn{min-height:40px;padding:4px 10px}
+}
