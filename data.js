@@ -98,7 +98,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img-placeholder.svg"],
+    images: ["img/p06-1.jpg","img/p06-2.jpg","img/p06-3.jpg"],
     ph: ["d7105747027d34e9"],
     featured: true
   },
@@ -189,7 +189,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img-placeholder.svg"],
+    images: ["img/p12-1.jpg","img/p12-2.jpg","img/p12-3.jpg"],
     ph: ["e4f46f6fcafd5071"],
     featured: false
   },
@@ -256,7 +256,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img-placeholder.svg"],
+    images: ["img/p17-1.jpg","img/p17-2.jpg","img/p17-3.jpg","img/p17-4.jpg"],
     ph: ["39cd5be1bccd6f27"],
     featured: false
   },
@@ -277,7 +277,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img-placeholder.svg"],
+    images: ["img/p18-1.jpg","img/p18-2.jpg"],
     ph: ["424e39e76e33a819"],
     featured: false
   },
