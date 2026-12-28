@@ -42,7 +42,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../1-p01-1.jpg", "../2-p01-2.jpg", "../24-q24-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["46212dfc89b476a4"],
     featured: true
   },
@@ -57,7 +57,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../3-p02-1.jpg", "../4-p02-2.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["02a23d57e0bbf185"],
     featured: true
   },
@@ -85,7 +85,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../7-p04-1.jpg", "../8-p04-2.jpg", "../9-p04-3.jpg", "../10-p04-4.jpg", "../25-q25-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["a909defc09bdac9c"],
     featured: true
   },
@@ -124,7 +124,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../16-p07-1.jpg", "../17-p07-2.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["db6c6d5f22b8e241"],
     featured: false
   },
@@ -159,7 +159,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../20-p09-1.jpg", "../21-p09-2.jpg", "../22-p09-3.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["116ea2beb539f756"],
     featured: false
   },
@@ -175,7 +175,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../23-p10-1.jpg", "../24-p10-2.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["7dbdf2fda2085ddf"],
     featured: false
   },
@@ -189,7 +189,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../1-q01-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["e4f46f6fcafd5071"],
     featured: false
   },
@@ -202,7 +202,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../2-q02-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["7b8d2231b455d6e7"],
     featured: false
   },
@@ -216,7 +216,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../4-q04-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["080fd48fa2e13fe1"],
     featured: false
   },
@@ -230,7 +230,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../5-q05-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["22209a3cd96e6b7c"],
     featured: false
   },
@@ -243,7 +243,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../6-q06-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["b6fab7ff295a3ed5"],
     featured: false
   },
@@ -256,7 +256,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../7-q07-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["39cd5be1bccd6f27"],
     featured: false
   },
@@ -277,7 +277,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../8-q08-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["424e39e76e33a819"],
     featured: false
   },
@@ -292,7 +292,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../9-q09-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["ad09e5480536e238"],
     featured: false
   },
@@ -306,7 +306,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../10-q10-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["3204a679c309c4cf"],
     featured: false
   },
@@ -321,7 +321,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../11-q11-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["a0d4620913d265f3"],
     featured: false
   },
@@ -334,7 +334,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../12-q12-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["4436eb0668dc02ba"],
     featured: false
   },
@@ -348,7 +348,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../13-q13-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["4536ec99e2f0384f"],
     featured: false
   },
@@ -362,7 +362,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../14-q14-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["219464b6a4063ec6"],
     featured: false
   },
@@ -378,7 +378,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../15-q15-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["b042543022c0b7e8"],
     featured: false
   },
@@ -398,7 +398,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../16-q16-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["ef44604a49edeed6"],
     featured: false
   },
@@ -413,7 +413,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../17-q17-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["4b5d1f87adaa3a11"],
     featured: false
   },
@@ -426,7 +426,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../18-q18-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["d743b5365822d12e"],
     featured: false
   },
@@ -442,7 +442,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../19-q19-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["ebeacf5030eb9b14"],
     featured: false
   },
@@ -456,7 +456,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../20-q20-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["19642e0a8a54ff32"],
     featured: false
   },
@@ -471,7 +471,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../21-q21-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["17642ae47e7d6a5c"],
     featured: false
   },
@@ -485,7 +485,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../22-q22-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["759130e1b8cffd4f"],
     featured: false
   },
@@ -498,7 +498,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["../23-q23-1.jpg"],
+    images: ["img-placeholder.svg"],
     ph: ["cbfc056baed3c6bd"],
     featured: false
   }
