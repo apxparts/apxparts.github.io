@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كتالوج قطع الغيار | APX Parts</title>
+<meta name="description" content="كتالوج أبكس بارتس لقطع غيار رينج روفر ولاند روفر وجاكوار. ابحث بالقطعة أو الموديل واستفسر على واتساب.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://apxparts.github.io/catalog.html">
+<link rel="alternate" hreflang="ar" href="https://apxparts.github.io/catalog.html">
+<link rel="alternate" hreflang="en" href="https://apxparts.github.io/catalog.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://apxparts.github.io/catalog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="APX Parts">
+<meta property="og:title" content="كتالوج قطع الغيار | APX Parts">
+<meta property="og:description" content="قطع غيار رينج روفر ولاند روفر وجاكوار.">
+<meta property="og:url" content="https://apxparts.github.io/catalog.html">
+<meta property="og:image" content="https://apxparts.github.io/4-radiator-a.jpg">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body data-title-ar="كتالوج قطع الغيار | APX Parts"
+      data-title-en="Spare parts catalog | APX Parts"
+      data-desc-ar="كتالوج أبكس بارتس لقطع غيار رينج روفر ولاند روفر وجاكوار. ابحث بالقطعة أو الموديل واستفسر على واتساب."
+      data-desc-en="APX Parts catalog of Range Rover, Land Rover and Jaguar spare parts. Search by part or model and ask on WhatsApp.">
+
+<a class="skip" href="#main"><span data-lang="ar">تخطَّ إلى المحتوى</span><span data-lang="en">Skip to content</span></a>
+
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="APX Parts" width="83" height="52"></a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية" data-ar-label="القائمة الرئيسية" data-en-label="Main menu">
+      <a href="catalog.html" aria-current="page"><span data-lang="ar">الكتالوج</span><span data-lang="en">Catalog</span></a>
+      <a href="index.html#brands"><span data-lang="ar">الماركات</span><span data-lang="en">Brands</span></a>
+      <a href="inquiry.html"><span data-lang="ar">استفسار بالشاسيه</span><span data-lang="en">VIN inquiry</span></a>
+      <a href="index.html#service"><span data-lang="ar">صيانة أمام منزلك</span><span data-lang="en">Home service</span></a>
+      <a href="index.html#contact"><span data-lang="ar">تواصل معنا</span><span data-lang="en">Contact</span></a>
+    </nav>
+    <button type="button" class="lang" data-set-lang lang="en">English</button>
+    <button type="button" class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="فتح القائمة" data-ar-label="فتح القائمة" data-en-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <h1><span data-lang="ar">كتالوج قطع الغيار</span><span data-lang="en">Spare parts catalog</span></h1>
+      <p><span data-lang="ar">ابحث باسم القطعة أو رقمها أو الموديل، أو استخدم الفلاتر.</span><span data-lang="en">Search by part name, part number or model, or use the filters.</span></p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <form id="filters" class="filters" role="search" autocomplete="off">
+        <div class="field">
+          <label for="q"><span data-lang="ar">بحث</span><span data-lang="en">Search</span></label>
+          <input type="search" id="q" name="q" placeholder="اسم القطعة أو رقمها أو الموديل" data-ar-placeholder="اسم القطعة أو رقمها أو الموديل" data-en-placeholder="Part name, number or model">
+        </div>
+        <div class="field">
+
+          <label for="brand"><span data-lang="ar">الماركة</span><span data-lang="en">Brand</span></label>
+          <select id="brand" name="brand"><option value="" data-ar="الكل" data-en="All">الكل</option></select>
+        </div>
+        <div class="field">
+          <label for="model"><span data-lang="ar">الموديل</span><span data-lang="en">Model</span></label>
+          <select id="model" name="model"><option value="" data-ar="الكل" data-en="All">الكل</option></select>
+        </div>
+        <div class="field">
+          <label for="year"><span data-lang="ar">سنة الصنع</span><span data-lang="en">Model year</span></label>
+          <select id="year" name="year"><option value="" data-ar="الكل" data-en="All">الكل</option></select>
+        </div>
+        <div class="field">
+          <label for="category"><span data-lang="ar">القسم</span><span data-lang="en">Category</span></label>
+          <select id="category" name="category"><option value="" data-ar="الكل" data-en="All">الكل</option></select>
+        </div>
+      </form>
+
+      <div class="toolbar">
+        <p id="count" role="status" aria-live="polite"></p>
+        <button type="reset" form="filters" class="btn"><span data-lang="ar">مسح الفلاتر</span><span data-lang="en">Clear filters</span></button>
+      </div>
+
+      <p class="notice"><span data-lang="ar">التوافق يختلف حسب المحرك وسنة الصنع. يجب تأكيده برقم الشاسيه قبل الطلب. القطع غير المسجل لها سنة تظهر مع أي سنة تختارها.</span><span data-lang="en">Fitment varies by engine and model year and must be confirmed with your VIN before ordering. Parts with no recorded year appear for any year you choose.</span></p>
+
+      <ul id="products" class="products" data-heading="h2"></ul>
+
+      <div id="empty" class="state" hidden>
+        <p><span data-lang="ar">لا توجد قطع مطابقة. امسح الفلاتر أو أرسل لنا استفسارًا برقم الشاسيه.</span><span data-lang="en">No matching parts. Clear the filters or send us a VIN inquiry.</span></p>
+        <a class="btn btn-red" href="inquiry.html"><span data-lang="ar">استفسار بالشاسيه</span><span data-lang="en">VIN inquiry</span></a>
+      </div>
+      <div id="load-error" class="state state-error" hidden>
+        <p><span data-lang="ar">تعذر تحميل القطع. حدّث الصفحة أو راسلنا على واتساب.</span><span data-lang="en">The parts did not load. Refresh the page or message us on WhatsApp.</span></p>
+
+      </div>
+      <noscript><p class="notice">فعّل JavaScript لعرض القطع، أو راسلنا على 01070606022. / Enable JavaScript to see parts, or message 01070606022.</p></noscript>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <h3>APX Parts</h3>
+      <p><span data-lang="ar">أبكس بارتس لقطع الغيار، في كل مصر.</span><span data-lang="en">Spare parts, serving all of Egypt.</span></p>
+    </div>
+    <ul>
+      <li><a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a></li>
+      <li><a href="index.html#brands"><span data-lang="ar">الماركات</span><span data-lang="en">Brands</span></a></li>
+      <li><a href="inquiry.html"><span data-lang="ar">استفسار بالشاسيه</span><span data-lang="en">VIN inquiry</span></a></li>
+    </ul>
+    <ul>
+      <li><a href="tel:+201070606022"><span class="phone">01070606022</span></a></li>
+      <li><a href="https://wa.me/201070606022" target="_blank" rel="noopener"><span data-lang="ar">واتساب</span><span data-lang="en">WhatsApp</span></a></li>
+    </ul>
+    <p class="legal"><span data-lang="ar">APX Parts أسماء الماركات وعلاماتها ملك لأصحابها.</span><span data-lang="en">APX Parts is an Brand names and logos belong to their owners.</span></p>
+  </div>
+</footer>
+
+<a class="btn wa-float" href="https://wa.me/201070606022" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
