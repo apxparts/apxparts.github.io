@@ -262,7 +262,7 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
 
 /* ChatGPT review round: cards, placeholder caption, brands, counts, mobile */
 .card-img{position:relative;display:block}
-.ph-note{position:absolute;inset-inline:0;bottom:12px;text-align:center;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#8b929c;pointer-events:none}
+.ph-note{position:absolute;inset-inline:0;bottom:12px;text-align:center;font-size:.72rem;letter-spacing:.06em;color:#8b929c;pointer-events:none}
 .gallery-frame{position:relative;background:var(--coal);border-radius:var(--r)}
 .gallery-frame .ph-note{bottom:16px}
 .card h2 a,.card h3 a{text-decoration:none}
@@ -312,5 +312,6 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
 @media (max-width:900px){.inquiry-grid{grid-template-columns:1fr;gap:24px}}
 /* Brand pages: tighter rhythm under the head */
 .brand-title{padding-block:calc(var(--space) * .8) calc(var(--space) * .8)}
+.brand-title + .section,.brand-title + .section + .section,.brand-title + .section + .section + .section{padding-block:calc(var(--space) * .55)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .chips li{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.9rem;color:var(--silver)}

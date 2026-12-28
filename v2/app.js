@@ -152,8 +152,8 @@
   function isPlaceholder(src) { return /img-placeholder/.test(src || ""); }
   function photoNote() {
     return el("span", { "class": "ph-note" },
-      el("span", { "data-lang": "ar" }, "الصورة قادمة قريبًا"),
-      el("span", { "data-lang": "en" }, "PHOTO COMING SOON"));
+      el("span", { "data-lang": "ar" }, "صورة القطعة غير متاحة حاليًا"),
+      el("span", { "data-lang": "en" }, "Product image unavailable"));
   }
   function card(p, heading) {
     var url = "product.html?id=" + encodeURIComponent(p.id);
