@@ -111,7 +111,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img/p07-1.jpg"],
+    images: ["img/p07-1.jpg", "img/p07-2.jpg"],
     ph: ["d331bbf52cf60fdb"],
     featured: false
   },
@@ -139,7 +139,7 @@ window.APX_PRODUCTS = [
     ],
     years: null,
     note: { ar: "", en: "" },
-    images: ["img/p09-1.jpg"],
+    images: ["img/p09-1.jpg", "img/p09-2.jpg", "img/p09-3.jpg"],
     ph: ["c1b4d6db6b2e9645"],
     featured: false
   },
