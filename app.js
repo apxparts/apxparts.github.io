@@ -84,11 +84,15 @@
   });
 
   /* ---------- Search ---------- */
+  function digits(s) {
+    return String(s || "").replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); });
+  }
   function normalize(s) {
     return String(s || "").toLowerCase()
       .replace(/[\u064B-\u065F\u0670\u0640]/g, "")
       .replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
       .replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); })
+      .replace(/طرمب/g, "طلمب")
       .trim();
   }
   function compact(s) { return normalize(s).replace(/[^a-z0-9]/g, ""); }
@@ -142,12 +146,13 @@
   function orderText(p) {
     var models = p.fits.map(loc).join(t("، ", ", "));
     return t("أريد السعر والتوافر: ", "Please send price and availability: ") +
-      loc(p.name) + (models ? " - " + models : "") + "\n" + t("رقم الشاسيه: ", "VIN: ");
+      loc(p.name) + (models ? " - " + models : "") + "\n" +
+      new URL("product.html?id=" + encodeURIComponent(p.id), location.href).href + "\n" + t("رقم الشاسيه: ", "VIN: ");
   }
 
   function orderButton(p) {
     return el("a", { "class": "btn btn-red", href: wa(orderText(p)), target: "_blank", rel: "noopener" },
-      t("اطلب على واتساب", "Order on WhatsApp"));
+      t("اسأل عن السعر والتوافر", "Ask price and availability"));
   }
   function isPlaceholder(src) { return /img-placeholder/.test(src || ""); }
   function photoNote() {
@@ -169,7 +174,10 @@
         el("div", { "class": "card-actions" },
           el("a", { "class": "btn", href: url }, t("التفاصيل", "Details")),
           orderButton(p))));
-    img.addEventListener("error", function () { li.remove(); }); // never show a photo-less card
+    img.addEventListener("error", function () { // keep the part listed
+      img.style.visibility = "hidden";
+      if (!media.querySelector(".ph-note")) media.append(photoNote());
+    });
     return li;
   }
 
@@ -372,7 +380,7 @@
       $$("input, select, textarea", form).forEach(function (input) {
         if (input.required && !input.value.trim()) fail(input, t("هذا الحقل مطلوب.", "This field is required."));
       });
-      var vin = fields.vin ? fields.vin.value.replace(/\s/g, "").toUpperCase() : "";
+      var vin = fields.vin ? digits(fields.vin.value).replace(/\s/g, "").toUpperCase() : "";
       if (vin && !/^[A-HJ-NPR-Z0-9]{17}$/.test(vin) && !fields.vin.hasAttribute("aria-invalid")) {
         fail(fields.vin, t("رقم الشاسيه ١٧ حرفًا ورقمًا، بدون I أو O أو Q.", "A VIN is 17 letters and numbers, without I, O or Q."));
       }
@@ -480,7 +488,7 @@
         if (err) err.hidden = ok;
         input.setAttribute("aria-invalid", ok ? "false" : "true");
         if (!ok) { input.focus(); return; }
-        window.open(wa([t("استفسار برقم الشاسيه", "VIN inquiry"), t("رقم الشاسيه: ", "VIN: ") + v]), "_blank", "noopener");
+        window.open(wa([t("استفسار برقم الشاسيه", "VIN inquiry"), t("رقم الشاسيه: ", "VIN: ") + v].join("\n")), "_blank", "noopener");
       });
     }
     var ask = $("#ask-form");
@@ -491,12 +499,12 @@
         var part = (f.part.value || "").trim();
         if (!part) { f.part.setAttribute("aria-invalid", "true"); f.part.focus(); return; }
         f.part.removeAttribute("aria-invalid");
-        var vin = (f.vin.value || "").replace(/\s/g, "").toUpperCase();
+        var vin = digits(f.vin.value).replace(/\s/g, "").toUpperCase();
         var lines = [t("استفسار عن قطعة غيار", "Spare part inquiry"), t("القطعة: ", "Part: ") + part];
         if (f.model.value.trim()) lines.push(t("الموديل: ", "Model: ") + f.model.value.trim());
-        if (f.year.value.trim()) lines.push(t("السنة: ", "Year: ") + f.year.value.trim());
+        if (f.year.value.trim()) lines.push(t("السنة: ", "Year: ") + digits(f.year.value).trim());
         if (vin) lines.push(t("رقم الشاسيه: ", "VIN: ") + vin);
-        var url = wa(lines);
+        var url = wa(lines.join("\n"));
         window.open(url, "_blank", "noopener");
         var status = ask.querySelector(".ask-status");
         if (!status) {
@@ -547,6 +555,15 @@
   }
 
 
+  /* ---------- Phones: Call button beside the WhatsApp bar ---------- */
+  function initCallBar() {
+    var float = $(".wa-float");
+    if (!float) return;
+    float.before(el("a", { "class": "btn call-float", href: "tel:+" + PHONE },
+      el("span", { "data-lang": "ar" }, "اتصل"), el("span", { "data-lang": "en" }, "Call")));
+  }
+
+  initCallBar();
   legacyProductLinks();
   catalogAliases();
   initMenu();

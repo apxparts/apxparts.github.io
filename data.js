@@ -41,7 +41,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Evoque", ar: "رينج روفر إيفوك" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "ديزل 2.2", en: "Diesel 2.2" },
     images: ["img-placeholder.svg"],
     ph: ["46212dfc89b476a4"],
     featured: true
@@ -138,7 +138,7 @@ window.APX_PRODUCTS = [
       { brand: "land-rover", en: "Defender", ar: "ديفندر" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "بنزين 3.0", en: "Petrol 3.0" },
     images: ["img/p09-1.jpg", "img/p09-2.jpg", "img/p09-3.jpg"],
     ph: ["c1b4d6db6b2e9645"],
     featured: false
@@ -158,7 +158,7 @@ window.APX_PRODUCTS = [
       { brand: "jaguar", en: "Jaguar XF", ar: "جاكوار XF" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "بنزين 2.0 إنجينيوم", en: "Petrol 2.0 Ingenium" },
     images: ["img-placeholder.svg"],
     ph: ["116ea2beb539f756"],
     featured: false
@@ -215,7 +215,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Velar", ar: "رينج روفر فيلار" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "3.0 V6", en: "3.0 V6" },
     images: ["img-placeholder.svg"],
     ph: ["080fd48fa2e13fe1"],
     featured: false
@@ -229,7 +229,7 @@ window.APX_PRODUCTS = [
       { brand: "land-rover", en: "Discovery 4", ar: "ديسكفري 4" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "ديزل", en: "Diesel" },
     images: ["img-placeholder.svg"],
     ph: ["22209a3cd96e6b7c"],
     featured: false
@@ -255,7 +255,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Evoque", ar: "رينج روفر إيفوك" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "بنزين 2.0", en: "Petrol 2.0" },
     images: ["img/p17-1.jpg","img/p17-2.jpg","img/p17-3.jpg","img/p17-4.jpg"],
     ph: ["39cd5be1bccd6f27"],
     featured: false

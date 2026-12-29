@@ -315,3 +315,11 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
 .brand-title + .section,.brand-title + .section + .section,.brand-title + .section + .section + .section{padding-block:calc(var(--space) * .55)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .chips li{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:.9rem;color:var(--silver)}
+
+/* Phones: Call and WhatsApp share the bottom bar */
+.call-float{display:none}
+@media (max-width:560px){
+  .call-float{display:flex;position:fixed;z-index:40;bottom:0;inset-inline-start:0;width:50%;height:calc(56px + env(safe-area-inset-bottom,0px));padding:0 0 env(safe-area-inset-bottom,0px);border:0;border-radius:0;background:var(--red)}
+  .wa-float{inset-inline-start:50%}
+}
+.hero p.hero-hours{margin:12px 0 0;font-size:.9rem}
