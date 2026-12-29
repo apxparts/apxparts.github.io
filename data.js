@@ -320,7 +320,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Sport", ar: "رينج روفر سبورت" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "ديزل 3.0 V6", en: "Diesel 3.0 V6" },
     images: ["img-placeholder.svg"],
     ph: ["a0d4620913d265f3"],
     featured: false
@@ -361,7 +361,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Sport L494", ar: "رينج روفر سبورت L494" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "بنزين 3.0 و 5.0", en: "Petrol 3.0 and 5.0" },
     images: ["img-placeholder.svg"],
     ph: ["219464b6a4063ec6"],
     featured: false
@@ -412,7 +412,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Velar", ar: "رينج روفر فيلار" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "2.0 إنجينيوم", en: "2.0 Ingenium" },
     images: ["img-placeholder.svg"],
     ph: ["4b5d1f87adaa3a11"],
     featured: false
@@ -441,7 +441,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Velar", ar: "رينج روفر فيلار" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "بنزين 3.0", en: "Petrol 3.0" },
     images: ["img-placeholder.svg"],
     ph: ["ebeacf5030eb9b14"],
     featured: false
@@ -455,7 +455,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Velar", ar: "رينج روفر فيلار" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "3.0", en: "3.0" },
     images: ["img-placeholder.svg"],
     ph: ["19642e0a8a54ff32"],
     featured: false
@@ -470,7 +470,7 @@ window.APX_PRODUCTS = [
       { brand: "range-rover", en: "Range Rover Sport", ar: "رينج روفر سبورت" }
     ],
     years: null,
-    note: { ar: "", en: "" },
+    note: { ar: "3.0", en: "3.0" },
     images: ["img-placeholder.svg"],
     ph: ["17642ae47e7d6a5c"],
     featured: false
