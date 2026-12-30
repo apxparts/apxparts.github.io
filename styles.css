@@ -323,3 +323,45 @@ html[dir="rtl"] .hero-scrim{background:linear-gradient(270deg,rgba(0,0,0,.88) 0%
   .wa-float{inset-inline-start:50%}
 }
 .hero p.hero-hours{margin:12px 0 0;font-size:.9rem}
+
+/* ===== Premium polish: brand cards, header, sections, footer ===== */
+.header{border-bottom:0;box-shadow:0 1px 0 var(--line),0 10px 24px rgba(0,0,0,.45)}
+.header::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--red) 30%,var(--silver) 70%,transparent)}
+.section h2{letter-spacing:0;margin-bottom:28px}
+.section-alt{border-block:1px solid var(--line)}
+
+.brands{gap:12px}
+.brands li{flex:1 1 calc(20% - 12px);outline:0;background:none}
+.brands li:nth-child(-n+3){flex-basis:calc(33.333% - 12px)}
+.brands .brand{min-height:136px;gap:10px;background-color:var(--coal);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:transform .2s,border-color .2s,background-color .2s}
+.brands li:nth-child(-n+3) .brand{min-height:168px;border-color:#6d747e}
+.brands li:nth-child(-n+3) .wordmark{font-size:clamp(1.15rem,2.4vw,1.75rem);font-weight:400}
+.brands .brand .wordmark,.brands .brand small{color:var(--silver)}
+.brands .brand::after{content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--red);transform:scaleX(0);transition:transform .2s}
+.brands .brand:hover,.brands .brand:focus-visible{transform:translateY(-3px);border-color:var(--silver);background-color:var(--steel)}
+
+.brands .brand:hover::after,.brands .brand:focus-visible::after{transform:scaleX(1)}
+.brand-logo{width:48px;height:48px;object-fit:contain;filter:invert(.86)}
+.brand-title .brand-logo{width:72px;height:72px;margin-bottom:12px;margin-inline:0}
+html[dir="rtl"] .brand-title .wordmark{text-align:right}
+
+.tile,.vehicle{border-radius:6px}
+a.tile{transition:transform .2s,background-color .2s}
+a.tile:hover{transform:translateY(-2px)}
+.footer h3{letter-spacing:.06em}
+.footer a{text-underline-offset:5px}
+.footer li a:hover{color:var(--white);text-decoration-color:var(--red)}
+
+@media (max-width:900px){.brands li{flex-basis:calc(33.333% - 12px)}}
+@media (max-width:560px){
+  .brands{display:flex;gap:10px}
+  .brands li{flex-basis:calc(50% - 10px)}
+
+  .brands li:nth-child(-n+3){flex-basis:100%}
+  .brands li:nth-child(-n+3) .brand{min-height:112px}
+  .section{padding-block:44px}
+}
+.brand-logo[src*="astonmartin"],.brand-logo[src*="mclaren"],.brand-logo[src*="bentley"],.brand-logo[src*="jaguar"],.brand-logo[src*="landrover"],.brand-logo[src*="cadillac"]{transform:scale(1.4)}
+
+/* Brand page hero: bigger box, no scale overflow */
+.brand-title .brand-logo{width:96px;height:96px;transform:none}

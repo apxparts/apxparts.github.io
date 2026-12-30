@@ -591,3 +591,37 @@
   });
 
 })();
+
+/* ---------- Brand logos (Simple Icons). Card keeps its name if a logo fails to load. ---------- */
+(function () {
+  "use strict";
+  var CDN = "https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/";
+  // To use your own licensed file instead: "jaguar": "logos/jaguar.svg"
+  var LOGOS = {
+    "jaguar": CDN + "jaguar.svg",
+    "land-rover": CDN + "landrover.svg",
+    "mercedes-benz": CDN + "mercedes.svg"
+  };
+  ["porsche", "bentley", "rolls-royce", "ferrari", "lamborghini", "maserati", "aston-martin", "mclaren", "cadillac"]
+    .forEach(function (k) { LOGOS[k] = CDN + k.replace("-", "") + ".svg"; });
+
+  function add(name, key) {
+    if (!LOGOS[key]) return;
+    var img = document.createElement("img");
+    img.className = "brand-logo";
+    img.alt = ""; // the brand name is written beside it
+    img.width = img.height = 48;
+    img.decoding = "async";
+    img.addEventListener("error", function () { img.remove(); });
+    img.src = LOGOS[key];
+    name.before(img);
+  }
+  document.querySelectorAll("a.brand").forEach(function (a) {
+    var key = (a.getAttribute("href") || "").match(/brand-([a-z-]+)\.html/);
+    var name = a.querySelector(".wordmark");
+    if (key && name) add(name, key[1]);
+  });
+  var title = document.querySelector(".brand-title .wordmark");
+  var page = location.pathname.match(/brand-([a-z-]+)\.html/);
+  if (title && page) add(title, page[1]);
+})();
